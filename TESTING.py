@@ -1,13 +1,16 @@
-r=int(input())
-c=int(input())
-l=[]
-for i in range(r):
-    v=list(map(int,input().split()))[:c]
-    l.append(v)
-print(l)
+Set1 = input().split()
+Set1 = set(Set1)
+di = {}
+for i in Set1:
+    if len(i) in di.keys():
+        L1= di[len(i)]
+        L1.append(i)
+    else:
+        
+        di[len(i)] =[i]
+print(di)
 
-for i in range(len(l)):
-    for j in range(len(l)-i-1):
-        if sum(l[j])>sum(l[j+1]):
-            l[j],l[j+1]=l[j+1],l[j]
-print(l)
+
+
+    
+
